@@ -1,0 +1,55 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Mon Feb  9 15:07:36 2026
+
+@author: dinesh zadane
+"""
+list_var = [2,4]
+for i in list_var:
+    print(i+1)
+
+def sum_func(a,b):
+    return a*b
+
+sum_func(3,4)
+
+
+sum_two_num = lambda a,b : a*b
+
+sum_two_num(3,4)
+def user_name:
+    
+list_var = [2,4,6,8,10]
+
+for i in list_var:
+    print(i)
+squares = list(map(lambda x : x**2, list_var))
+print(squares)
+
+map()
+
+
+filter()
+num = [1,2,3,4,5,6,7,8,9,10,11,12,13,14]
+
+for i in num:
+    if i%2==0:
+        print(i)
+        
+  class student:
+      def __init(self, name, roll_no, subject):
+          self.name = name
+          self.roll_no = roll no 
+          self.subject = subject
+          self.laptop = None 
+          
+      def get_formatted_name(self):
+          return self.name.capatalize()
+      
+        
+      def  get_subject_should(self):
+          return self.subject
+         
+        
+
+
